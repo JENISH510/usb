@@ -42,6 +42,10 @@ The GHDL suite has 19 benches, including the integrated controller. The
 ECP5-5G EVN test harness pairs the core with a mock PIPE link partner
 and BRAM-backed host memory.
 
+A separate mixed-language Questa UVM smoke environment is documented in
+[tests/questa](tests/questa/README.md). It exercises link training and xHCI
+MMIO only; it does not replace the GHDL/VUnit suite.
+
 See [DESIGN.md](DESIGN.md) for integration and implementation details and [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow.
 
 ## License
